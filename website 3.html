@@ -1,0 +1,288 @@
+
+<html>
+
+<head>
+   
+    <title>HeistInn</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: "Segoe UI", Arial, sans-serif;
+            background-color: #120f10;
+            color: #ffffff;
+        }
+
+        header {
+            background-color: #8f1d1d;
+            border-bottom: 3px solid #eab308;
+            padding: 14px 24px;
+            position: sticky;
+            top: 0;
+            z-index: 10;
+        }
+
+        nav {
+            max-width: 1000px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 24px;
+        }
+
+        nav a {
+            color: #ffffff;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 15px;
+            padding: 4px 2px;
+            border-bottom: 2px solid transparent;
+        }
+
+        nav a:hover {
+            color: #fde047;
+            border-bottom-color: #fde047;
+        }
+
+        .banner {
+            min-height: 420px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 48px 20px;
+            background:
+                radial-gradient(circle at top, rgba(185, 28, 28, 0.55), transparent 60%),
+                linear-gradient(135deg, #1a1112 0%, #2a0c0e 55%, #120f10 100%);
+        }
+
+        .banner-text {
+            width: 100%;
+            max-width: 640px;
+            text-align: center;
+            background-color: rgba(18, 15, 16, 0.85);
+            border: 1px solid rgba(253, 224, 71, 0.45);
+            border-radius: 14px;
+            padding: 28px 32px;
+            box-shadow: 0 14px 36px rgba(0, 0, 0, 0.45);
+        }
+
+        .tag {
+            display: inline-block;
+            font-size: 12px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1.2px;
+            color: #fde047;
+            margin-bottom: 8px;
+        }
+
+        .banner-text h1 {
+            margin: 0 0 10px;
+            font-size: 38px;
+        }
+
+        .banner-text p {
+            margin: 0;
+            font-size: 16px;
+            line-height: 1.6;
+            color: #f3f4f6;
+        }
+
+        .meta {
+            margin-top: 14px;
+            font-size: 13px;
+            color: #d1d5db;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 48px 20px;
+        }
+
+        .section-box {
+            background-color: #1d1517;
+            border: 1px solid rgba(253, 224, 71, 0.3);
+            border-left: 5px solid #dc2626;
+            border-radius: 12px;
+            padding: 26px;
+            margin-bottom: 40px;
+        }
+
+        .section-box h2,
+        .portfolio-wrap h2,
+        .social-section h2 {
+            margin: 0 0 12px;
+            color: #fde047;
+            font-size: 26px;
+        }
+
+        .section-box p {
+            margin: 0;
+            line-height: 1.7;
+            color: #e5e7eb;
+        }
+
+        .portfolio-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+            margin-top: 18px;
+        }
+
+        .card {
+            background-color: #1d1517;
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            border-radius: 12px;
+            padding: 20px;
+        }
+
+        .card h3 {
+            margin: 0 0 8px;
+            color: #ffffff;
+            font-size: 18px;
+        }
+
+        .card p {
+            margin: 0;
+            color: #d1d5db;
+            font-size: 14px;
+            line-height: 1.55;
+        }
+
+        .social-section {
+            margin-top: 40px;
+            background-color: #1d1517;
+            border: 1px solid rgba(253, 224, 71, 0.3);
+            border-radius: 12px;
+            padding: 26px;
+            text-align: center;
+        }
+
+        .social-section p {
+            margin: 0 0 18px;
+            color: #e5e7eb;
+        }
+
+        .social-links {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 14px;
+        }
+
+        .social-links a {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 10px 18px;
+            border-radius: 999px;
+            background-color: #8f1d1d;
+            color: #ffffff;
+            text-decoration: none;
+            font-weight: 600;
+            border: 1px solid rgba(253, 224, 71, 0.45);
+        }
+
+        .social-links a:hover {
+            background-color: #b91c1c;
+            color: #fde047;
+        }
+
+        footer {
+            background-color: #0b0909;
+            border-top: 2px solid #8f1d1d;
+            padding: 28px 20px;
+            text-align: center;
+            color: #d1d5db;
+            font-size: 14px;
+            line-height: 1.7;
+        }
+
+        footer strong {
+            color: #fde047;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <nav aria-label="Primary Navigation">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#portfolio">Portfolio</a>
+            <a href="#social">Social</a>
+            <a href="#location">Location</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="banner" id="home">
+            <div class="banner-text">
+                <span class="tag">Money Heist-Themed Dining</span>
+                <h1>HeistInn</h1>
+                <p>North Indian curries, tandoori platters, Indo-Chinese favorites, mocktails, and private dining in
+                    Purnia.</p>
+                <div class="meta">Ford Company Chowk, Navratan Hatta · Open daily until 11 PM</div>
+            </div>
+        </section>
+
+        <div class="container">
+            <section class="section-box" id="about">
+                <h2>About HeistInn</h2>
+                <p>
+                    Located at Ford Company Chowk in Navratan Hatta, Purnia, HeistInn blends a bold Money Heist-inspired
+                    setting with freshly cooked North Indian and Indo-Chinese dishes. From birthday celebrations and
+                    happy-hour bites to relaxed family dinners, it serves guests every day until 11 PM.
+                </p>
+            </section>
+
+            <section class="portfolio-wrap" id="portfolio">
+                <h2>Restaurant Portfolio</h2>
+                <div class="portfolio-grid">
+                    <div class="card">
+                        <h3>Paneer &amp; Tandoori</h3>
+                        <p>Rich paneer curries, smoky tandoori platters, and classic breads made fresh to order.</p>
+                    </div>
+                    <div class="card">
+                        <h3>Indo-Chinese &amp; Bites</h3>
+                        <p>Wok-tossed starters, noodles, and happy-hour plates built for sharing with friends.</p>
+                    </div>
+                    <div class="card">
+                        <h3>Mocktails &amp; Shakes</h3>
+                        <p>Chilled coolers, signature mocktails, and thick shakes to pair with every meal.</p>
+                    </div>
+                    <div class="card">
+                        <h3>Private Dining</h3>
+                        <p>Dedicated spaces for birthdays, group hangouts, and family gatherings until 11 PM.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="social-section" id="social">
+                <h2>Follow HeistInn</h2>
+                <p>Stay updated on happy-hour bites, new platters, and birthday table bookings.</p>
+                <div class="social-links">
+                    <a href="#social" aria-label="Instagram">📸 Instagram</a>
+                    <a href="#social" aria-label="Facebook">📘 Facebook</a>
+                    <a href="#social" aria-label="YouTube">▶️ YouTube</a>
+                    <a href="#location" aria-label="Maps">📍 Maps</a>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer id="location">
+        <p><strong>HeistInn</strong> — Ford Company Chowk, Navratan Hatta, Purnia</p>
+        <p>Open daily until 11 PM · North Indian, Indo-Chinese</p>
+        <p>&copy; 2026 HeistInn. All rights reserved.</p>
+    </footer>
+
+</body>
+
+</html>
